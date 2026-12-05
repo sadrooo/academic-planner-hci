@@ -82,6 +82,23 @@ The interactive prototype was designed and developed using Figma.
 - Interactive Prototyping
 - Usability Testing
 
+## Usability testing
+
+Six participants, 19–24, regular smartphone users. Task completion:
+
+| Task | Completed |
+|---|---|
+| Find the next exam | 6/6 |
+| Use the calendar | 6/6 |
+| Open course details | 6/6 |
+| Edit the profile | 6/6 |
+| Read the progress view | 5/6 |
+
+Navigation was judged simple and consistent. The problems found were about
+legibility rather than structure: summary sections were hard to read, parts of
+the Dashboard and Profile were cut off, and the "Tempo Pianificato" and "Ore di
+Studio" cards were too low-contrast.
+
 ## Project Status
 
 The current version includes a complete high-fidelity interactive prototype. Future developments could include calendar synchronization, intelligent notifications, personalized study recommendations and integration with e-learning platforms.
